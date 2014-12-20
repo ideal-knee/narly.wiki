@@ -1,6 +1,3 @@
-Narly Notes
-===========
-
 I'm starting to like where this is going, so I wanted to jot down some notes so I don't forget.
 
 Roadmap
