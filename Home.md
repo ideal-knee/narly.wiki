@@ -11,3 +11,4 @@ Roadmap
     * Namespaces
       * Multiple file output
       * Header file generation
+  4. Better documentation
