@@ -5,7 +5,7 @@ Roadmap
 
   1. ~~Implement core code generation functionality~~
   2. Implement all features of C
-    * *I'm currently going through K&R and implementing features/examples as I go.*
+    * *I'm currently going through K&R and implementing features/examples as I go*
   3. Start thinking about adding fancy stuff
     * First class and higher order functions
     * Namespaces
