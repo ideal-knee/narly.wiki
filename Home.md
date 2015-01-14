@@ -13,5 +13,6 @@ Roadmap
     * Namespaces
       * Multiple file output
       * Header file generation
+    * Protocols
   5. Better documentation
   6. Better tooling
