@@ -6,6 +6,7 @@ Roadmap
   1. ~~Implement core code generation functionality~~
   2. Implement all features of C
     * *I'm currently going through K&R and implementing features/examples as I go*
+      * *Done through section 2.7* :crying_cat_face:
   3. Implement REPL
   4. Start thinking about adding fancy stuff
     * First class and higher order functions
