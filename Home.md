@@ -9,7 +9,6 @@ Roadmap
       * *Done through section 2.10* :crying_cat_face:
   3. Implement REPL
   4. Start thinking about adding fancy stuff
-    * First class and higher order functions
     * Namespaces
       * Multiple file output
       * Header file generation
